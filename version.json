@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "builtAt": "2026-11-26T10:43:05.904Z",
+  "notes": "Adds the in-app update button: check for newer builds in Settings and install them with one click.",
+  "package": "jarvis.zip",
+  "size": 487260,
+  "sha256": "6d2502095199dabced1c5d3549b11b877d080ad94663702027e2c322455903da"
+}
